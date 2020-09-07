@@ -1,0 +1,7 @@
+Type | Value
+---- | -----
+Weapon | 0x80
+Armor | 0x20
+Helmet | 0x40
+Boots | 0x10
+Accessory | 0x8
