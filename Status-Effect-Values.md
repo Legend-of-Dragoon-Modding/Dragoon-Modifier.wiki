@@ -1,0 +1,11 @@
+Status Effect | Value
+------------- | -----
+Death | 0x0
+Petrify | 0x1
+Bewitched | 0x2
+Confuse | 0x4
+Fear | 0x8
+Stun | 0x10
+Arm Blocking | 0x20
+Dispirit | 0x40
+Poison | 0x80
