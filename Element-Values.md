@@ -1,0 +1,10 @@
+Element | Value
+------- | -----
+Water | 0x1
+Earth | 0x2   
+Dark | 0x4   
+Non-Elemental | 0x8
+Thunder | 0x10
+Light | 0x20
+Wind | 0x40  
+Fire | 0x80   
