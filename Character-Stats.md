@@ -16,7 +16,7 @@ Lavitz | 1
 Rose | 3
 Shana | 2
 
-To traverse the table per character multiple the character offset by their ID. To traverse through the levels use the character offset + (level offset * level).
+To traverse the table per character multiple the character offset by their position in the table above. To traverse through the levels use the character offset + (level offset * level).
 
 Here is the layout of the table.
 
