@@ -16,7 +16,7 @@
 ## RAM Addresses
 
 ### All
-1. [Text Encoding](Text Encoding)
+1. [Text Encoding](https://github.com/Zychronix/Dragoon-Modifier/wiki/Text-Encoding)
 
 ### Field
 1. [General](https://github.com/Zychronix/Dragoon-Modifier/wiki/Field-General)
