@@ -16,13 +16,13 @@
 ## RAM Addresses
 
 ### All
-1. Text Encoding
+1. [Text Encoding](Text Encoding)
 
 ### Field
-1. General
-2. Character Stats
-3. Dragoon Stats
-4. Equips
+1. [General](https://github.com/Zychronix/Dragoon-Modifier/wiki/Field-General)
+2. [Character Stats](https://github.com/Zychronix/Dragoon-Modifier/wiki/Character-Stats)
+3. [Dragoon Stats](https://github.com/Zychronix/Dragoon-Modifier/wiki/Dragoon-Stats)
+4. [Equips](https://github.com/Zychronix/Dragoon-Modifier/wiki/Equips)
 5. Items
 6. Additions
 7. Text Table
