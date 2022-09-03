@@ -13,8 +13,8 @@ Position | Name | Notes
 0x1 | [Type](https://github.com/Zychronix/Dragoon-Modifier/wiki/Item-Type-Values)
 0x3 | [Who Equips](https://github.com/Zychronix/Dragoon-Modifier/wiki/Who-Equips-Values)
 0x4 | [Element](https://github.com/Zychronix/Dragoon-Modifier/wiki/Element-Values)
-0x6 | Half Element | Flag Type
-0x7 | Element Immunity | Flag Type
+0x6 | Half [Element](https://github.com/Zychronix/Dragoon-Modifier/wiki/Element-Values) | Flag Type
+0x7 | [Element](https://github.com/Zychronix/Dragoon-Modifier/wiki/Element-Values) Immunity | Flag Type
 0x8 | [Status](https://github.com/Zychronix/Dragoon-Modifier/wiki/Status-Effect-Values) Resist
 0xA | AT | AT is split into two for a total of 510
 0xF | SPD
@@ -27,4 +27,4 @@ Position | Name | Notes
 0x16 | A-AV
 0x17 | M-AV
 0x19 | [Status](https://github.com/Zychronix/Dragoon-Modifier/wiki/Status-Effect-Values) on Hit
-0x1B | Status on Hit Chance | Percentage
+0x1B | [Status](https://github.com/Zychronix/Dragoon-Modifier/wiki/Status-Effect-Values) on Hit Chance | Percentage
